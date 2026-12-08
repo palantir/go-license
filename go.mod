@@ -2,7 +2,7 @@ module github.com/palantir/go-license
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/palantir/godel/v2 v2.208.0
