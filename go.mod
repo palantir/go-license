@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.5
 
 require (
-	github.com/palantir/godel/v2 v2.208.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/palantir/pkg/matcher v1.3.0
 	github.com/pkg/errors v0.9.1
@@ -17,8 +17,8 @@ require (
 require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/nmiyake/pkg/errorstringer v1.1.0 // indirect
-	github.com/palantir/pkg v1.3.0 // indirect
-	github.com/palantir/witchcraft-go-error v1.52.0 // indirect
+	github.com/palantir/pkg v1.5.0 // indirect
+	github.com/palantir/witchcraft-go-error v1.53.0 // indirect
 	github.com/palantir/witchcraft-go-params v1.52.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
